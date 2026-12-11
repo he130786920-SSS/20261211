@@ -1,0 +1,284 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Microsoft JhengHei", "PingFang TC", -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #fffbeb;
+  color: #1f2937;
+  line-height: 1.6;
+  padding: 16px;
+}
+
+/* 上方標題列 */
+header {
+  max-width: 1200px;
+  margin: 0 auto 18px auto;
+  background: linear-gradient(135deg, #f59e0b, #ea580c);
+  color: #ffffff;
+  padding: 18px 24px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-shadow: 0 4px 14px rgba(234, 88, 12, 0.22);
+}
+
+header h1 {
+  font-size: 1.55rem;
+  font-weight: 800;
+}
+
+header .subtitle {
+  font-size: 0.95rem;
+  opacity: 0.95;
+  margin-top: 4px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-actions button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #d97706;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.header-actions button:hover {
+  background-color: #fef3c7;
+}
+
+/* 中間左右並排、上下對齊 */
+main#app {
+  max-width: 1200px;
+  margin: 0 auto 18px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+#h5p-area,
+#p5-area,
+#records-area {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  border: 2px solid #fde68a;
+  display: flex;
+  flex-direction: column;
+}
+
+.section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+  border-bottom: 2px dashed #fef3c7;
+  gap: 8px;
+}
+
+.section-top h2,
+#records-area h2 {
+  font-size: 1.15rem;
+  color: #b45309;
+}
+
+.badge {
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.badge.score {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.badge.count {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+#h5p-container {
+  flex: 1;
+  min-height: 360px;
+}
+
+#h5p-container iframe {
+  width: 100%;
+  border: none;
+}
+
+.warn {
+  background-color: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+/* 右側數圓圈畫布區 */
+#p5-canvas-holder {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f9ff;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 360px;
+  border: 2px solid #bae6fd;
+}
+
+#p5-canvas-holder canvas {
+  max-width: 100%;
+  height: auto !important;
+  display: block;
+  cursor: pointer;
+}
+
+.hint {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #4b5563;
+  margin-top: 10px;
+}
+
+/* 下方作答紀錄區 */
+#records-area {
+  max-width: 1200px;
+  margin: 0 auto 16px auto;
+}
+
+.records-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 2px dashed #fef3c7;
+}
+
+.records-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.records-toolbar label {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.records-toolbar input {
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  width: 140px;
+}
+
+.records-toolbar button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #e5e7eb;
+  color: #374151;
+  transition: background-color 0.15s ease;
+}
+
+.records-toolbar button:hover {
+  background-color: #d1d5db;
+}
+
+.records-toolbar button.danger {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.records-toolbar button.danger:hover {
+  background-color: #fecaca;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+th, td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #fef3c7;
+}
+
+th {
+  background-color: #fffbeb;
+  color: #92400e;
+  font-weight: 700;
+}
+
+.empty-row td {
+  text-align: center;
+  color: #9ca3af;
+  padding: 24px;
+}
+
+.status-correct {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.status-wrong {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+
+/* 手機與平板響應式設計 */
+@media (max-width: 768px) {
+  main#app {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

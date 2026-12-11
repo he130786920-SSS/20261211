@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>幼兒園數數樂園｜H5P ⇄ p5.js</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>🎈 幼兒園數數樂園</h1>
+      <p class="subtitle">H5P 負責作答與判分，p5.js 負責出題與動畫</p>
+    </div>
+    <div class="header-actions">
+      <span id="round-badge" class="badge">第 1 題</span>
+      <button type="button" id="btn-new-round">🔄 換一組圓圈</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- 左側：H5P 是非題區 -->
+    <section id="h5p-area">
+      <div class="section-top">
+        <h2>H5P 是非題</h2>
+        <span id="score-badge" class="badge score">⭐ 得分：0 分</span>
+      </div>
+      <div id="h5p-container"></div>
+    </section>
+
+    <!-- 右側：p5.js 畫布區 -->
+    <section id="p5-area">
+      <div class="section-top">
+        <h2>p5.js 畫布</h2>
+        <span id="counted-badge" class="badge count">已點選：0 個</span>
+      </div>
+      <div id="p5-canvas-holder"></div>
+      <p class="hint">💡 點一點右邊的圓圈，會依序顯示 1, 2, 3… 幫你數數喔！</p>
+    </section>
+  </main>
+
+  <!-- 下方：作答紀錄區 -->
+  <section id="records-area">
+    <div class="records-header">
+      <h2>📋 作答紀錄</h2>
+      <div class="records-toolbar">
+        <label for="student-name">姓名：</label>
+        <input type="text" id="student-name" placeholder="請輸入姓名">
+        <button type="button" id="btn-export-csv">⬇ 匯出 CSV</button>
+        <button type="button" id="btn-clear-records" class="danger">清除紀錄</button>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>第幾次</th>
+            <th>題目</th>
+            <th>實際圓圈數</th>
+            <th>作答</th>
+            <th>結果</th>
+            <th>時間</th>
+          </tr>
+        </thead>
+        <tbody id="records-tbody">
+          <tr class="empty-row">
+            <td colspan="6">尚未有作答紀錄，請先點圓圈數數再作答！</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    H5P 內容由 H5P（MIT）題型產生，播放器使用 h5p-standalone（MIT），動畫使用 p5.js（LGPL）。
+  </footer>
+
+  <script src="lib/p5.min.js"></script>
+  <script src="h5p-player/main.bundle.js"></script>
+  <script>
+  // 老師已寫好：載入 H5P（不要改這一段，除非需求卡要你加 customCss 或 contentUserData）
+  const H5P_PATH = 'h5p/count-tf';
+  window.h5pReady = (async () => {
+    const el = document.getElementById('h5p-container');
+    try {
+      const ok = await fetch(H5P_PATH + '/h5p.json').then(r => r.ok).catch(() => false);
+      if (!ok) { el.innerHTML = '<p class="warn">找不到 ' + H5P_PATH + '/h5p.json：請確認老師的 H5P 內容已放進 h5p 資料夾，並用 Live Server 開啟（不能直接點兩下開檔）。</p>'; return null; }
+      await new H5PStandalone.H5P(el, {
+        h5pJsonPath: H5P_PATH,
+        frameJs: 'h5p-player/frame.bundle.js',
+        frameCss: 'h5p-player/styles/h5p.css'
+      });
+      return el.querySelector('iframe');
+    } catch (e) { el.innerHTML = '<p class="warn">H5P 載入失敗：' + e.message + '</p>'; return null; }
+  })();
+  </script>
+  <script src="bridge.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>

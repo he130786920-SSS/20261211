@@ -1,0 +1,412 @@
+{
+ "introPage": {
+  "showIntroPage": false,
+  "startButtonText": "開始",
+  "introduction": ""
+ },
+ "progressType": "dots",
+ "passPercentage": 60,
+ "questions": [
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "8d729975-3c5c-47f0-9774-1a1eeafbc224",
+   "metadata": {
+    "title": "網頁的內容（標題、段落、按鈕）主要寫在哪"
+   },
+   "params": {
+    "question": "<p>網頁的內容（標題、段落、按鈕）主要寫在哪一種檔案？</p>",
+    "answers": [
+     {
+      "text": "<div>index.html</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>style.css</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>sketch.js</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "0ba9b78c-2a0e-4ddb-b1ca-55ff72af0dc7",
+   "metadata": {
+    "title": "p5.js 裡每秒會重複執行很多次、用來"
+   },
+   "params": {
+    "question": "<p>p5.js 裡每秒會重複執行很多次、用來畫動畫的函式是？</p>",
+    "answers": [
+     {
+      "text": "<div>setup()</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>draw()</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>preload()</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "a06a534e-db93-4084-a9c2-3138ca5341d4",
+   "metadata": {
+    "title": "要改變網頁的顏色與版面，主要修改哪一種檔"
+   },
+   "params": {
+    "question": "<p>要改變網頁的顏色與版面，主要修改哪一種檔案？</p>",
+    "answers": [
+     {
+      "text": "<div>style.css</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>index.html</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>h5p.json</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "subContentId": "0023b71f-4156-4039-be85-fff3b0e16c76",
+   "metadata": {
+    "title": "H5P 題目放在網頁的哪一種元素裡，外面"
+   },
+   "params": {
+    "question": "<p>H5P 題目放在網頁的哪一種元素裡，外面的 CSS 管不到？</p>",
+    "answers": [
+     {
+      "text": "<div>iframe</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>canvas</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>table</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": false,
+     "enableSolutionsButton": false,
+     "enableCheckButton": true,
+     "type": "single",
+     "singlePoint": true,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "答錯",
+     "correctAnswer": "答對",
+     "shouldCheck": "應選",
+     "shouldNotCheck": "不應選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  },
+  {
+   "library": "H5P.TrueFalse 1.8",
+   "subContentId": "7ccece58-217b-4c65-ae50-8e3977951a1f",
+   "metadata": {
+    "title": "是非"
+   },
+   "params": {
+    "question": "<p>作答結果可以從 H5P 傳給 p5.js，讓畫面跟著改變。</p>",
+    "correct": "true",
+    "l10n": {
+     "trueText": "是",
+     "falseText": "否",
+     "score": "得分 @score / @total",
+     "checkAnswer": "檢查",
+     "submitAnswer": "送出",
+     "showSolutionButton": "看答案",
+     "tryAgain": "再試一次",
+     "wrongAnswerMessage": "答錯了",
+     "correctAnswerMessage": "答對了！",
+     "scoreBarLabel": "得分 :num / :total",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "顯示答案",
+     "a11yRetry": "重試"
+    },
+    "behaviour": {
+     "enableRetry": true,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": true
+    },
+    "media": {
+     "disableImageZooming": false
+    }
+   }
+  }
+ ],
+ "disableBackwardsNavigation": false,
+ "randomQuestions": false,
+ "endGame": {
+  "showResultPage": true,
+  "showSolutionButton": true,
+  "showRetryButton": true,
+  "noResultMessage": "完成",
+  "message": "你的成績：",
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 100,
+    "feedback": "做得好！看看右邊的知識樹長得如何。"
+   }
+  ],
+  "solutionButtonText": "看答案",
+  "retryButtonText": "再試一次",
+  "finishButtonText": "完成",
+  "submitButtonText": "送出",
+  "showAnimations": false,
+  "skippable": false,
+  "skipButtonText": "略過"
+ },
+ "override": {
+  "checkButton": true
+ },
+ "texts": {
+  "prevButton": "上一題",
+  "nextButton": "下一題",
+  "finishButton": "完成",
+  "submitButton": "送出",
+  "textualProgress": "第 @current 題，共 @total 題",
+  "jumpToQuestion": "第 %d 題，共 %total 題",
+  "questionLabel": "題目",
+  "readSpeakerProgress": "第 @current 題，共 @total 題",
+  "unansweredText": "未作答",
+  "answeredText": "已作答",
+  "currentQuestionText": "目前題目",
+  "navigationLabel": "題目"
+ }
+}
